@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=30&pause=2000&color=27B35E&center=true&vCenter=true&width=650&height=38&lines=Ol%C3%A1%2C+eu+sou+o+Luy!+%F0%9F%91%8B" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=30&duration=3500&pause=10500&color=27B35E&center=true&vCenter=true&width=650&height=38&lines=Ol%C3%A1%2C+eu+sou+o+Luy!+%F0%9F%91%8B" alt="Typing SVG" />
   </a>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=18&pause=1000&color=A371F7&center=true&vCenter=true&width=650&height=26&lines=1%C2%BA+Semestre+DS+%E2%80%A2+SENAI;IoT%2C+Backend+%26+Cloud" alt="Subtitulo Animado" />
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=18&duration=2500&pause=4500&color=A371F7&center=true&vCenter=true&width=650&height=26&lines=1%C2%BA+Semestre+DS+%E2%80%A2+SENAI;IoT%2C+Backend+%26+Cloud" alt="Subtitulo Animado" />
   </a>
   
   <p>
