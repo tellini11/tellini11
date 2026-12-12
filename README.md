@@ -1,7 +1,11 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=30&pause=1000&color=27B35EFF&center=true&vCenter=true&width=650&lines=Ol%C3%A1%2C+eu+sou+o+Luy!+%F0%9F%91%8B;Dev+em+forma%C3%A7%C3%A3o+no+SENAI+%F0%9F%92%BB;Foco+em+IoT%2C+Backend+%26+Cloud+%F0%9F%9A%80" alt="Typing SVG" /> 
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=30&pause=2000&color=27B35E&center=true&vCenter=true&width=650&height=38&lines=Ol%C3%A1%2C+eu+sou+o+Luy!+%F0%9F%91%8B" alt="Typing SVG" />
   </a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=18&pause=1000&color=A371F7&center=true&vCenter=true&width=650&height=26&lines=1%C2%BA+Semestre+DS+%E2%80%A2+SENAI;IoT%2C+Backend+%26+Cloud" alt="Subtitulo Animado" />
+  </a>
+  
   <p>
     <a href="https://github.com/tellini11">
       <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -49,11 +53,13 @@ Atualmente estou cursando o **1º semestre do Técnico em Desenvolvimento de Sis
 ### 🐍 Contribuições
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake.svg" />
-    <img alt="Animação da cobrinha nas contribuições" src="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
+  <a href="https://tellini11.github.io/snake-game/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake.svg" />
+      <img alt="Animação da cobrinha nas contribuições" src="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
+    </picture>
+  </a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:24283B&height=100&section=footer" width="100%" />
