@@ -46,6 +46,20 @@ Atualmente estou cursando o **1º semestre do Técnico em Desenvolvimento de Sis
 
 ---
 
+### 🐍 Contribuições
+
 <div align="center">
-  <sub>Feito com 💻 por Luy Tellini • Em constante evolução no mundo do código.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake.svg" />
+    <img alt="Animação da cobrinha nas contribuições" src="https://raw.githubusercontent.com/tellini11/tellini11/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:24283B&height=100&section=footer" width="100%" />
+
+---
+
+<div align="center">
+  <sub>Feito com 💻 por Luy Tellini</sub>
 </div>
