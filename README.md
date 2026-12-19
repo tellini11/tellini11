@@ -63,9 +63,3 @@ Atualmente estou cursando o **1º semestre do Técnico em Desenvolvimento de Sis
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:24283B&height=100&section=footer" width="100%" />
-
----
-
-<div align="center">
-  <sub>Feito com 💻 por Luy Tellini</sub>
-</div>
